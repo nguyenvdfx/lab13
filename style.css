@@ -1,0 +1,30 @@
+.bg-img1{
+  background-color: #000;
+  background-size: cover;
+  background-image: url('img1.jpg');
+  height: 650px;
+}
+
+.bg-img2{
+  background-color: #000;
+  background-size: cover;
+  background-image: url('img2.jpg');
+  height: 650px;
+}
+
+.bg-img3{
+  background-color: #000;
+  background-size: cover;
+  background-image: url('img3.jpg');
+  height: 650px;
+}
+
+button{
+  display: none;
+}
+
+.footer{
+  position: absolute;
+  bottom: 5%;
+  left: 5%;
+}
